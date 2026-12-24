@@ -9,9 +9,48 @@
 
 **Sin cuentas ni registro.** Los datos se guardan en tu dispositivo.
 
-> 📦 **Descarga:** la primera versión para Android todavía no está publicada. Cuando lo esté, el APK aparecerá en [Releases](https://github.com/camu-al/kura/releases).
+> 📦 **Descarga:** la primera versión para Android todavía no está publicada. Cuando lo esté, aparecerá en [Releases](https://github.com/camu-al/kura/releases). Consulta [cómo instalar y actualizar](#-instalar-y-actualizar).
 
 > 💾 **Tus datos:** no se sincronizan entre dispositivos. Para conservarlos o trasladarlos, crea una copia en **Ajustes → Datos**. Desinstalar la aplicación los elimina.
+
+---
+
+## 📲 Instalar y actualizar
+
+Solo para **Android**. No hay versión para iPhone ni instalador para ordenador.
+
+### Primera instalación
+
+1. En el móvil, abre [la última versión](https://github.com/camu-al/kura/releases/latest).
+2. En **Assets**, pulsa `kura.apk` para descargarlo.
+3. Abre el archivo descargado.
+4. Si Android lo pide, permite **instalar aplicaciones desconocidas** para el navegador o el gestor de archivos que estés usando, y vuelve atrás.
+5. Pulsa **Instalar** y abre Kura.
+
+Android puede avisar de que la aplicación no viene de Google Play. Descarga Kura únicamente desde este repositorio.
+
+### Actualizar
+
+Kura comprueba al abrirse si hay una versión nueva. También puedes mirarlo en **Ajustes → Datos → Actualizaciones**.
+
+1. Haz una copia de seguridad en **Ajustes → Datos**.
+2. Pulsa **Descargar**.
+3. Abre el APK y confirma **Actualizar**. **No desinstales la aplicación:** tus datos se conservan.
+
+### Si algo falla
+
+| Problema | Qué hacer |
+|----------|-----------|
+| «Aplicación no instalada» | Comprueba que queda espacio libre. Si tenías una versión de prueba anterior, puede estar firmada de otra forma: haz una copia de seguridad, desinstálala e instala de nuevo. |
+| No avisa de una versión nueva | Revisa la conexión y mira en **Ajustes → Datos → Actualizaciones**. |
+| La cámara no abre | En los ajustes de Android, da permiso de cámara a Kura. |
+
+## 🚀 Primeros pasos
+
+1. **Elige un juego** en la pantalla de inicio.
+2. **Añade cartas** buscándolas por nombre, importando una lista o, en Magic y One Piece, con el escáner.
+3. **Organízalas** en carpetas y monta tus mazos.
+4. **Guarda una copia** de vez en cuando en **Ajustes → Datos**.
 
 ---
 
