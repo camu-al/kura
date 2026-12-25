@@ -9,10 +9,6 @@
 
 **Sin cuentas ni registro.** Los datos se guardan en tu dispositivo.
 
-> 📦 **Android:** [descargar la última versión](https://github.com/camu-al/kura/releases/latest) (archivo `kura.apk`) · 🌐 **iPhone, iPad y ordenador:** [abrir Kura en el navegador](https://kura-tcg.pages.dev/). Consulta [cómo instalar y actualizar](#-instalar-y-actualizar).
-
-> 💾 **Tus datos:** no se sincronizan entre dispositivos. Para conservarlos o trasladarlos, crea una copia en **Ajustes → Datos**. Desinstalar la aplicación los elimina.
-
 ---
 
 ## 📲 Instalar y actualizar
