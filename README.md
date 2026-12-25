@@ -163,23 +163,6 @@ Los precios son orientativos y dependen de estos servicios; pueden no coincidir 
 
 ---
 
-## 🔄 Estado del Proyecto
-
-Kura está **en desarrollo activo**. Versión actual: **1.4.0**.
-
-Próximos pasos:
-
-- [ ] Historial de compras y ganancias.
-- [ ] Prioridad y precio objetivo en la lista de deseos.
-
-## ⚖️ Aviso Legal
-
-**Kura es un proyecto de aficionado, gratuito y no oficial.** No está afiliado, patrocinado ni respaldado por Wizards of the Coast, Bandai, Shueisha, Toei Animation, The Pokémon Company, Nintendo, Game Freak ni Creatures.
-
-*Magic: The Gathering*, *One Piece Card Game* y *Pokémon*, junto con sus cartas, ilustraciones, nombres y logotipos, pertenecen a sus respectivos titulares.
-
----
-
 ## 👤 Contacto
 
 <div align="left">
