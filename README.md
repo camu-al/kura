@@ -161,15 +161,4 @@ Los precios son orientativos y dependen de estos servicios; pueden no coincidir 
   </tr>
 </table>
 
----
 
-## 👤 Contacto
-
-<div align="left">
-  <a href="https://www.linkedin.com/in/camu-al/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=flat" height="40" alt="LinkedIn" />
-  </a>
-  <a href="mailto:camudeveloper@gmail.com">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&style=flat" height="40" alt="Email" />
-  </a>
-</div>
