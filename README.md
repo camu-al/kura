@@ -5,7 +5,7 @@
 ![Stack](https://img.shields.io/badge/Stack-React_Native_|_Expo_|_TypeScript-blue)
 ![Platform](https://img.shields.io/badge/Platform-Android_|_Web-green)
 
-**Kura** (蔵, «almacén») es una aplicación gratuita para gestionar colecciones y mazos de **Magic: The Gathering**, **One Piece Card Game** y **Pokémon TCG**: busca cartas, organízalas en carpetas, monta mazos, escanéalas con la cámara y consulta su valor estimado.
+**蔵 Kura** es una aplicación gratuita para gestionar colecciones y mazos de **Magic: The Gathering**, **One Piece Card Game** y **Pokémon TCG**: busca cartas, organízalas en carpetas, monta mazos, escanéalas con la cámara y consulta su valor estimado.
 
 **Sin cuentas ni registro.** Los datos se guardan en tu dispositivo.
 
