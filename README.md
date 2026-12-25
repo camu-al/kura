@@ -9,7 +9,7 @@
 
 **Sin cuentas ni registro.** Los datos se guardan en tu dispositivo.
 
-> 📦 **Descarga:** [última versión para Android](https://github.com/camu-al/kura/releases/latest) (archivo `kura.apk`) · 💻 **En ordenador:** [abrir Kura en el navegador](https://kura-tcg.pages.dev/). Consulta [cómo instalar y actualizar](#-instalar-y-actualizar).
+> 📦 **Android:** [descargar la última versión](https://github.com/camu-al/kura/releases/latest) (archivo `kura.apk`) · 🌐 **iPhone, iPad y ordenador:** [abrir Kura en el navegador](https://kura-tcg.pages.dev/). Consulta [cómo instalar y actualizar](#-instalar-y-actualizar).
 
 > 💾 **Tus datos:** no se sincronizan entre dispositivos. Para conservarlos o trasladarlos, crea una copia en **Ajustes → Datos**. Desinstalar la aplicación los elimina.
 
@@ -17,42 +17,13 @@
 
 ## 📲 Instalar y actualizar
 
-La aplicación es para **Android** 7.0 o posterior (ocupa unos 86 MB la descarga). En ordenador se usa desde el navegador, sin instalar nada. No hay versión para iPhone.
+Elige tu dispositivo para ver la guía paso a paso:
 
-### En ordenador
-
-Abre [kura-tcg.pages.dev](https://kura-tcg.pages.dev/) en el navegador y guárdalo en favoritos.
-
-- Los datos se guardan en ese navegador y **no se sincronizan** con el móvil. Para pasarlos, crea una copia en **Ajustes → Datos** y restáurala en el otro.
-- Si borras los datos del navegador, se pierden: haz una copia de vez en cuando.
-- El escáner del navegador es más sencillo que el de Android: hay que encajar la carta en el marco.
-- Usa una sola pestaña a la vez.
-
-### Primera instalación en Android
-
-1. En el móvil, abre [la última versión](https://github.com/camu-al/kura/releases/latest).
-2. En **Assets**, pulsa `kura.apk` para descargarlo.
-3. Abre el archivo descargado.
-4. Si Android lo pide, permite **instalar aplicaciones desconocidas** para el navegador o el gestor de archivos que estés usando, y vuelve atrás.
-5. Pulsa **Instalar** y abre Kura.
-
-Android puede avisar de que la aplicación no viene de Google Play. Descarga Kura únicamente desde este repositorio.
-
-### Actualizar
-
-Kura comprueba al abrirse si hay una versión nueva. También puedes mirarlo en **Ajustes → Datos → Actualizaciones**.
-
-1. Haz una copia de seguridad en **Ajustes → Datos**.
-2. Pulsa **Descargar**.
-3. Abre el APK y confirma **Actualizar**. **No desinstales la aplicación:** tus datos se conservan.
-
-### Si algo falla
-
-| Problema | Qué hacer |
-|----------|-----------|
-| «Aplicación no instalada» | Comprueba que queda espacio libre. Si tenías una versión de prueba anterior, puede estar firmada de otra forma: haz una copia de seguridad, desinstálala e instala de nuevo. |
-| No avisa de una versión nueva | Revisa la conexión y mira en **Ajustes → Datos → Actualizaciones**. |
-| La cámara no abre | En los ajustes de Android, da permiso de cámara a Kura. |
+| Dispositivo | Cómo se usa | Guía |
+|-------------|-------------|------|
+| 🤖 **Android** 7.0 o posterior | Aplicación (`kura.apk`, unos 86 MB) | [Instalar en Android](docs/instalar-android.md) |
+| 🍎 **iPhone y iPad** | Versión web en la pantalla de inicio | [Usar en iPhone y iPad](docs/instalar-iphone.md) |
+| 💻 **Ordenador** | Navegador, sin instalar nada | [Usar en el ordenador](docs/instalar-ordenador.md) |
 
 ## 🚀 Primeros pasos
 
