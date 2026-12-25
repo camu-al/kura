@@ -1,15 +1,15 @@
 # 🎴 Kura – Gestor de colecciones y mazos TCG
 
-![Status](https://img.shields.io/badge/Status-En_desarrollo-blue)
+![Status](https://img.shields.io/badge/Versión-1.4.0-blue)
 ![Category](https://img.shields.io/badge/Category-App_móvil_/_Coleccionismo-purple)
 ![Stack](https://img.shields.io/badge/Stack-React_Native_|_Expo_|_TypeScript-blue)
-![Platform](https://img.shields.io/badge/Platform-Android-green)
+![Platform](https://img.shields.io/badge/Platform-Android_|_Web-green)
 
 **Kura** (蔵, «almacén») es una aplicación gratuita para gestionar colecciones y mazos de **Magic: The Gathering**, **One Piece Card Game** y **Pokémon TCG**: busca cartas, organízalas en carpetas, monta mazos, escanéalas con la cámara y consulta su valor estimado.
 
 **Sin cuentas ni registro.** Los datos se guardan en tu dispositivo.
 
-> 📦 **Descarga:** la primera versión para Android todavía no está publicada. Cuando lo esté, aparecerá en [Releases](https://github.com/camu-al/kura/releases). Consulta [cómo instalar y actualizar](#-instalar-y-actualizar).
+> 📦 **Descarga:** [última versión para Android](https://github.com/camu-al/kura/releases/latest) (archivo `kura.apk`) · 💻 **En ordenador:** [abrir Kura en el navegador](https://kura-tcg.pages.dev/). Consulta [cómo instalar y actualizar](#-instalar-y-actualizar).
 
 > 💾 **Tus datos:** no se sincronizan entre dispositivos. Para conservarlos o trasladarlos, crea una copia en **Ajustes → Datos**. Desinstalar la aplicación los elimina.
 
@@ -17,9 +17,18 @@
 
 ## 📲 Instalar y actualizar
 
-Solo para **Android**. No hay versión para iPhone ni instalador para ordenador.
+La aplicación es para **Android** 7.0 o posterior (ocupa unos 86 MB la descarga). En ordenador se usa desde el navegador, sin instalar nada. No hay versión para iPhone.
 
-### Primera instalación
+### En ordenador
+
+Abre [kura-tcg.pages.dev](https://kura-tcg.pages.dev/) en el navegador y guárdalo en favoritos.
+
+- Los datos se guardan en ese navegador y **no se sincronizan** con el móvil. Para pasarlos, crea una copia en **Ajustes → Datos** y restáurala en el otro.
+- Si borras los datos del navegador, se pierden: haz una copia de vez en cuando.
+- El escáner del navegador es más sencillo que el de Android: hay que encajar la carta en el marco.
+- Usa una sola pestaña a la vez.
+
+### Primera instalación en Android
 
 1. En el móvil, abre [la última versión](https://github.com/camu-al/kura/releases/latest).
 2. En **Assets**, pulsa `kura.apk` para descargarlo.
@@ -48,7 +57,7 @@ Kura comprueba al abrirse si hay una versión nueva. También puedes mirarlo en 
 ## 🚀 Primeros pasos
 
 1. **Elige un juego** en la pantalla de inicio.
-2. **Añade cartas** buscándolas por nombre, importando una lista o, en Magic y One Piece, con el escáner.
+2. **Añade cartas** buscándolas por nombre, importando una lista o con el escáner.
 3. **Organízalas** en carpetas y monta tus mazos.
 4. **Guarda una copia** de vez en cuando en **Ajustes → Datos**.
 
@@ -80,12 +89,16 @@ El objetivo de Kura es reunir en un solo lugar la colección física de varios j
 
 ### 📷 Escáner
 
-* Reconoce cartas de **Magic** y **One Piece** con la cámara.
+* Reconoce cartas de **Magic**, **One Piece** y **Pokémon** por su imagen, sin tener que centrarlas.
+* Añade sola la carta cuando no hay duda, con sonido, vibración y opción de deshacer.
 * Si no puede decidir la impresión, muestra alternativas en lugar de adivinar.
-* El texto de la carta se lee en el propio dispositivo.
+* Lista editable antes de guardar: copias, acabado, estado, idioma, impresión y total estimado.
+* El reconocimiento se hace en el propio dispositivo.
+* Las ediciones que salgan después de la versión instalada no se reconocen por imagen hasta actualizar la aplicación.
 
 ### 📈 Estadísticas y partidas
 
+* Precio de cada versión (Normal, Holo, Reverse holo, Foil o arte alternativo) y tienda preferida.
 * Valor estimado, cartas únicas y duplicadas, rareza, color y tipo.
 * Historial de valor y progreso por edición (Magic).
 * Contador de vidas para 2 a 6 jugadores, con daño de comandante y contadores.
@@ -103,7 +116,7 @@ graph TD
     B --> D["Repositorios"]
     D --> E["SQLite en el dispositivo"]
     C --> F["APIs públicas de cartas y precios"]
-    A --> G["Escáner: cámara y OCR local"]
+    A --> G["Escáner: cámara, reconocimiento por imagen y OCR"]
     G --> B
 
     style A fill:#2563EB,stroke:#333,color:#fff
@@ -122,10 +135,10 @@ graph TD
 | **Lenguaje** | TypeScript |
 | **Aplicación** | React Native, Expo, Expo Router |
 | **Persistencia** | SQLite (expo-sqlite) |
-| **Escáner** | expo-camera, Tesseract.js |
+| **Escáner** | CameraX, ONNX Runtime y ML Kit en Android; Tesseract.js en web |
 | **Testing** | node:test |
 | **Calidad de código** | TypeScript, ESLint |
-| **Distribución** | APK en GitHub Releases, compilado con GitHub Actions |
+| **Distribución** | APK firmado en GitHub Releases y web en Cloudflare Pages |
 
 ## 🔗 Fuentes de Datos
 
@@ -133,11 +146,11 @@ graph TD
 |--------|-----|
 | [Scryfall](https://scryfall.com/docs/api) | Cartas, legalidad y precios de Magic |
 | [OPTCG API](https://optcgapi.com) | Cartas y precios de One Piece |
-| [TCGdex](https://tcgdex.dev) | Cartas de Pokémon en español |
-| [Pokémon TCG API](https://docs.pokemontcg.io) | Cartas y precios de Pokémon |
+| [TCGdex](https://tcgdex.dev) | Cartas de Pokémon en español y sus precios |
+| [Pokémon TCG API](https://docs.pokemontcg.io) | Reserva si TCGdex no responde (en inglés) |
 | [Frankfurter](https://api.frankfurter.dev) | Tipo de cambio del BCE |
 
-Los precios son orientativos y dependen de estos servicios.
+Los precios son orientativos y dependen de estos servicios; pueden no coincidir con los de la tienda. One Piece solo tiene precios en dólares, convertibles a euros.
 
 ## 📸 Galería
 
@@ -181,15 +194,12 @@ Los precios son orientativos y dependen de estos servicios.
 
 ## 🔄 Estado del Proyecto
 
-Kura está **en desarrollo activo** y aún sin versión pública.
+Kura está **en desarrollo activo**. Versión actual: **1.4.0**.
 
 Próximos pasos:
 
-- [ ] Validar la aplicación y el escáner en dispositivos Android reales.
-- [ ] Publicar la primera versión descargable.
 - [ ] Historial de compras y ganancias.
 - [ ] Prioridad y precio objetivo en la lista de deseos.
-- [ ] Escáner para Pokémon.
 
 ## ⚖️ Aviso Legal
 
