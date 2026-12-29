@@ -1,6 +1,6 @@
 # 🎴 Kura – Gestor de colecciones y mazos TCG
 
-![Status](https://img.shields.io/badge/Versión-1.4.0-blue)
+![Status](https://img.shields.io/badge/Versión-1.6.0-blue)
 ![Category](https://img.shields.io/badge/Category-App_móvil_/_Coleccionismo-purple)
 ![Stack](https://img.shields.io/badge/Stack-React_Native_|_Expo_|_TypeScript-blue)
 ![Platform](https://img.shields.io/badge/Platform-Android_|_Web-green)
@@ -45,6 +45,8 @@ El objetivo de Kura es reunir en un solo lugar la colección física de varios j
 * Búsqueda de cartas por juego, con filtros y elección de impresión.
 * Carpetas y subcarpetas, con cantidad, acabado, estado, idioma, precio, etiquetas y notas por copia.
 * Listas de cartas deseadas, con lo que ya tienes y lo que te falta.
+* Ficha de carta única: cantidad, zona y versión en la misma pantalla, con opción de deshacer.
+* Tu propia foto en las cartas que no tienen imagen.
 * Importación desde CSV (Kura, ManaBox, Moxfield), JSON y listas de texto; exportación a CSV, JSON y TXT.
 
 ### 🧩 Mazos
@@ -66,6 +68,7 @@ El objetivo de Kura es reunir en un solo lugar la colección física de varios j
 ### 📈 Estadísticas y partidas
 
 * Precio de cada versión (Normal, Holo, Reverse holo, Foil o arte alternativo) y tienda preferida.
+* En Pokémon, detalle de Cardmarket: mínimo, tendencia, media y medias de 7 y 30 días.
 * Valor estimado, cartas únicas y duplicadas, rareza, color y tipo.
 * Historial de valor y progreso por edición (Magic).
 * Contador de vidas para 2 a 6 jugadores, con daño de comandante y contadores.
