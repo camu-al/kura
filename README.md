@@ -1,6 +1,6 @@
 # 🎴 Kura – Gestor de colecciones y mazos TCG
 
-![Status](https://img.shields.io/badge/Versión-1.8.0-blue)
+![Status](https://img.shields.io/badge/Versión-1.9.0-blue)
 ![Category](https://img.shields.io/badge/Category-App_móvil_/_Coleccionismo-purple)
 ![Stack](https://img.shields.io/badge/Stack-React_Native_|_Expo_|_TypeScript-blue)
 ![Platform](https://img.shields.io/badge/Platform-Android_|_Web-green)
@@ -68,7 +68,8 @@ El objetivo de Kura es reunir en un solo lugar la colección física de varios j
 ### 👥 Perfil y comunidad
 
 * Perfil local, sin cuenta, con código de amigo.
-* Compartir perfil, mazos, carpetas y listas mediante un archivo o un código QR: no hay servidor.
+* Compartir perfil, mazos, carpetas y listas mediante un archivo o un código QR: no hay servidor propio.
+* Compartir automático (opcional, con tu cuenta de Google): tus amigos ven tus cambios sin que les envíes nada. El archivo vive en tu propio Google Drive. **En pruebas:** de momento solo pueden iniciar sesión las cuentas autorizadas.
 * Comparador con tu colección y copia de un mazo recibido.
 
 ### 📈 Estadísticas y partidas
@@ -124,6 +125,7 @@ graph TD
 | [OPTCG API](https://optcgapi.com) | Cartas y precios de One Piece |
 | [TCGdex](https://tcgdex.dev) | Cartas y precios de Pokémon, en español e inglés |
 | [Frankfurter](https://api.frankfurter.dev) | Tipo de cambio del BCE |
+| [Google Drive](https://developers.google.com/drive) | Compartir automático entre amigos, solo si se activa |
 
 Los precios son orientativos y dependen de estos servicios; pueden no coincidir con los de la tienda. One Piece solo tiene precios en dólares, convertibles a euros.
 
