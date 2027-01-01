@@ -1,6 +1,6 @@
 # 🎴 Kura – Gestor de colecciones y mazos TCG
 
-![Status](https://img.shields.io/badge/Versión-1.6.0-blue)
+![Status](https://img.shields.io/badge/Versión-1.8.0-blue)
 ![Category](https://img.shields.io/badge/Category-App_móvil_/_Coleccionismo-purple)
 ![Stack](https://img.shields.io/badge/Stack-React_Native_|_Expo_|_TypeScript-blue)
 ![Platform](https://img.shields.io/badge/Platform-Android_|_Web-green)
@@ -17,7 +17,7 @@ Elige tu dispositivo para ver la guía paso a paso:
 
 | Dispositivo | Cómo se usa | Guía |
 |-------------|-------------|------|
-| 🤖 **Android** 7.0 o posterior | Aplicación (`kura.apk`, unos 86 MB) | [Instalar en Android](docs/instalar-android.md) |
+| 🤖 **Android** 7.0 o posterior | Aplicación (`kura.apk`, unos 87 MB) | [Instalar en Android](docs/instalar-android.md) |
 | 🍎 **iPhone y iPad** | Versión web en la pantalla de inicio | [Usar en iPhone y iPad](docs/instalar-iphone.md) |
 | 💻 **Ordenador** | Navegador, sin instalar nada | [Usar en el ordenador](docs/instalar-ordenador.md) |
 
@@ -26,7 +26,7 @@ Elige tu dispositivo para ver la guía paso a paso:
 1. **Elige un juego** en la pantalla de inicio.
 2. **Añade cartas** buscándolas por nombre, importando una lista o con el escáner.
 3. **Organízalas** en carpetas y monta tus mazos.
-4. **Guarda una copia** de vez en cuando en **Ajustes → Datos**.
+4. **Guarda una copia** de vez en cuando en **Ajustes → Datos y copias de seguridad**.
 
 ---
 
@@ -64,6 +64,12 @@ El objetivo de Kura es reunir en un solo lugar la colección física de varios j
 * Lista editable antes de guardar: copias, acabado, estado, idioma, impresión y total estimado.
 * El reconocimiento se hace en el propio dispositivo.
 * Las ediciones que salgan después de la versión instalada no se reconocen por imagen hasta actualizar la aplicación.
+
+### 👥 Perfil y comunidad
+
+* Perfil local, sin cuenta, con código de amigo.
+* Compartir perfil, mazos, carpetas y listas mediante un archivo o un código QR: no hay servidor.
+* Comparador con tu colección y copia de un mazo recibido.
 
 ### 📈 Estadísticas y partidas
 
@@ -116,11 +122,18 @@ graph TD
 |--------|-----|
 | [Scryfall](https://scryfall.com/docs/api) | Cartas, legalidad y precios de Magic |
 | [OPTCG API](https://optcgapi.com) | Cartas y precios de One Piece |
-| [TCGdex](https://tcgdex.dev) | Cartas de Pokémon en español y sus precios |
-| [Pokémon TCG API](https://docs.pokemontcg.io) | Reserva si TCGdex no responde (en inglés) |
+| [TCGdex](https://tcgdex.dev) | Cartas y precios de Pokémon, en español e inglés |
 | [Frankfurter](https://api.frankfurter.dev) | Tipo de cambio del BCE |
 
 Los precios son orientativos y dependen de estos servicios; pueden no coincidir con los de la tienda. One Piece solo tiene precios en dólares, convertibles a euros.
+
+## ⚖️ Privacidad e información legal
+
+La política de privacidad, los términos, el aviso legal y las licencias están dentro de la app, en **Ajustes → Acerca de y actualizaciones**.
+
+Kura es gratuita e independiente. No está afiliada a Wizards of the Coast, The Pokémon Company, Nintendo ni Bandai; las marcas e imágenes pertenecen a sus propietarios. No es software de código abierto.
+
+Los errores y sugerencias técnicas pueden contarse en [Issues](https://github.com/camu-al/kura/issues). Es un canal público: no incluyas datos personales.
 
 ## 📸 Galería
 

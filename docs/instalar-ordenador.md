@@ -15,7 +15,7 @@ El nombre de estas opciones puede variar según la versión del navegador.
 
 ## Tus datos
 
-- Se guardan en ese navegador. Los datos **no se sincronizan** entre dispositivos. Para pasarlos, crea una copia en **Ajustes → Datos** y restáurala en el otro.
+- Se guardan en ese navegador. Los datos **no se sincronizan** entre dispositivos. Para pasarlos, crea una copia en **Ajustes → Datos y copias de seguridad** y restáurala en el otro.
 - Si borras los datos del navegador, se pierden: haz una copia de vez en cuando.
 - Usa una sola pestaña a la vez.
 

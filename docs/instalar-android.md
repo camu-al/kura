@@ -2,7 +2,7 @@
 
 [← Volver a Kura](../README.md) · [Android](instalar-android.md) · [iPhone y iPad](instalar-iphone.md) · [Ordenador](instalar-ordenador.md)
 
-Para Android 7.0 o posterior. La descarga ocupa unos 86 MB.
+Para Android 7.0 o posterior. La descarga ocupa unos 87 MB.
 
 ## Primera instalación
 
@@ -16,9 +16,9 @@ Android puede avisar de que la aplicación no viene de Google Play. Descarga Kur
 
 ## Actualizar
 
-Kura comprueba al abrirse si hay una versión nueva. También puedes mirarlo en **Ajustes → Datos → Actualizaciones**.
+Kura comprueba al abrirse si hay una versión nueva. También puedes mirarlo en **Ajustes → Acerca de y actualizaciones**.
 
-1. Haz una copia de seguridad en **Ajustes → Datos**.
+1. Haz una copia de seguridad en **Ajustes → Datos y copias de seguridad**.
 2. Pulsa **Descargar**.
 3. Abre el APK y confirma **Actualizar**. **No desinstales la aplicación:** tus datos se conservan.
 
@@ -27,5 +27,5 @@ Kura comprueba al abrirse si hay una versión nueva. También puedes mirarlo en 
 | Problema | Qué hacer |
 |----------|-----------|
 | «Aplicación no instalada» | Comprueba que queda espacio libre. Si tenías una versión de prueba anterior, puede estar firmada de otra forma: haz una copia de seguridad, desinstálala e instala de nuevo. |
-| No avisa de una versión nueva | Revisa la conexión y mira en **Ajustes → Datos → Actualizaciones**. |
+| No avisa de una versión nueva | Revisa la conexión y mira en **Ajustes → Acerca de y actualizaciones**. |
 | La cámara no abre | En los ajustes de Android, da permiso de cámara a Kura. |

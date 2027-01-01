@@ -15,8 +15,8 @@ No hay aplicación en la App Store y el archivo `kura.apk` solo sirve en Android
 ## Importante sobre tus datos
 
 - **Instálala antes de añadir cartas** y ábrela siempre desde el icono: lo que guardes en Safari puede no aparecer en la aplicación de la pantalla de inicio.
-- Los datos se guardan en el propio dispositivo. Si borras los datos del sitio o eliminas el icono, puedes perderlos: haz una copia de vez en cuando en **Ajustes → Datos**.
-- Los datos **no se sincronizan** entre dispositivos. Para pasarlos, crea una copia en **Ajustes → Datos** y restáurala en el otro.
+- Los datos se guardan en el propio dispositivo. Si borras los datos del sitio o eliminas el icono, puedes perderlos: haz una copia de vez en cuando en **Ajustes → Datos y copias de seguridad**.
+- Los datos **no se sincronizan** entre dispositivos. Para pasarlos, crea una copia en **Ajustes → Datos y copias de seguridad** y restáurala en el otro.
 
 ## Actualizar
 
